@@ -46,7 +46,7 @@ function bindMode(host: string | null): BindMode {
 }
 
 function tlsPreset(values: NodeFormValues, selected: ProtocolKey[]): TlsPreset {
-  if (selected.length === 0 || selected.every((protocol) => !values.config.protocols[protocol].tls)) return 'off';
+  if (selected.every((protocol) => !values.config.protocols[protocol].tls)) return 'off';
   if (selected.every((protocol) => values.config.protocols[protocol].tls)) return 'on';
   return 'custom';
 }

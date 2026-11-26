@@ -44,7 +44,6 @@ interface Props {
 }
 
 export default function ColumnsTable({
-  object,
   columns,
   page,
   perPage,
